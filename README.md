@@ -1,5 +1,4 @@
-# dam-gate-hydrostatic-force
-Hydrostatic force and center of pressure calculation using definite integrals and Python.
+
 # Dam Gate Hydrostatic Force Analysis
 
 A first-year Computer Engineering project developed
